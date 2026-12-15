@@ -27,6 +27,7 @@ See also: [Software](softwares.md), [Modeling Languages](modeling-languages.md),
 - [highspy](https://pypi.org/project/highspy/) - Python interface to the HiGHS optimization solver.
 - [mip](https://www.python-mip.com/) - Python tools for modeling and solving mixed-integer linear programs.
 - [NetworkX](https://networkx.org/) - Python package for graph algorithms and network analysis.
+- [np-lab](https://github.com/simomistralii/np-lab) - Python solvers for NP-hard problems (SAT, TSP, knapsack, and graph problems) with benchmarks that compare them.
 - [OR-Tools](https://developers.google.com/optimization) - Python APIs for CP-SAT, routing, scheduling, flows, assignment, and linear solving.
 - [PuLP](https://coin-or.github.io/pulp/) - Python modeling package for linear and integer programming.
 - [Pyomo](https://www.pyomo.org/) - Python algebraic modeling language for optimization.
