@@ -78,6 +78,7 @@ AI often predicts, classifies, recommends, or generates. OR decides under constr
 - [OR-Tools](https://developers.google.com/optimization) - Optimization tools useful for building decision systems.
 - [Ray RLlib](https://docs.ray.io/en/latest/rllib/) - Reinforcement learning library for sequential decision experiments.
 - [Optuna](https://optuna.org/) - Hyperparameter and black-box optimization framework.
+- [Q-NSAI Constraint Bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust neuro-symbolic constraint verifier (288.9 ns/op) and QUBO combinatorial optimization benchmark with a C-ABI interface and ROS 2 wrapper.
 
 ## Papers and Surveys
 
